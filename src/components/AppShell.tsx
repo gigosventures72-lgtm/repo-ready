@@ -1523,6 +1523,7 @@ export function AppShell({
     [unread],
   );
 
+  const workspaceTheme = useApplyWorkspaceTheme();
   const [collapsed, setCollapsed] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
